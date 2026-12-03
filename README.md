@@ -11,3 +11,7 @@ On the saved **100,000-element** run, Merge Sort recorded **1,536,357** comparis
 1. Open [sorting-benchmarks.ipynb](sorting-benchmarks.ipynb) in Jupyter.
 2. Install the notebook dependencies with `python -m pip install jupyterlab numpy pandas matplotlib`.
 3. Start with the correctness tests and smaller benchmarks. The dedicated 100,000-element Bubble Sort cell is a long run. You can read the saved result or skip that cell on a quick walkthrough.
+
+## Presentation
+
+The [benchmark slides](sorting-benchmark-slides.pdf) walk through the results, input-order effects, and my individual study of in-place sorting. The PDF is a compact viewing copy of the final 20-slide deck.
